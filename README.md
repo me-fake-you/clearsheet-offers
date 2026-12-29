@@ -1,25 +1,18 @@
-# ClearSheet
+# ClearSheet — Document QA Demonstrations
 
-Business documents in. Clean, review-ready Excel out.
+A noncommercial portfolio of AI-assisted spreadsheet QA examples. All names, values and sample documents are synthetic. This repository does not accept orders, payments, customer files, or contact details.
 
-ClearSheet is validating three small, fixed-scope starter services:
+[English portfolio](https://me-fake-you.github.io/clearsheet-offers/) · [中文作品集](https://me-fake-you.github.io/clearsheet-offers/zh/) · [Browser-only format check](https://me-fake-you.github.io/clearsheet-offers/compatibility-check/)
 
-- invoices and bills to structured Excel;
-- purchase orders and supplier quotes to comparison-ready Excel;
-- freight and logistics documents to a consistent shipment workbook.
+## Synthetic workbooks
 
-[View the three offers](https://me-fake-you.github.io/clearsheet-offers/) · [中文服务说明](https://me-fake-you.github.io/clearsheet-offers/zh/) · [Run the private-in-browser compatibility check](https://me-fake-you.github.io/clearsheet-offers/compatibility-check/) · [Ask for a structure-only review](https://github.com/me-fake-you/clearsheet-offers/issues/new?template=compatibility-check.yml)
+- [Invoices and bills](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-invoice-demo-synthetic.xlsx)
+- [Purchase orders and quotes](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-po-quote-demo-synthetic.xlsx)
+- [International freight](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-freight-demo-synthetic.xlsx)
+- [Last-mile dispatch and proof of delivery](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-last-mile-dispatch-pod-demo-synthetic.xlsx)
 
-Download the reviewed synthetic workbooks: [invoice / bills](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-invoice-demo-synthetic.xlsx) · [purchase orders / quotes](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-po-quote-demo-synthetic.xlsx) · [international freight / logistics](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-freight-demo-synthetic.xlsx) · [last-mile dispatch / POD](https://me-fake-you.github.io/clearsheet-offers/downloads/clearsheet-last-mile-dispatch-pod-demo-synthetic.xlsx).
+Inspect structured fields, formulas, source references and QA notes. These are demonstrations, not client results or accuracy guarantees. The optional format check runs locally in the browser and stores or sends nothing.
 
-Starter prices are experiments: **$10 / $20 / $30** and **¥29 / ¥49 / ¥99**. Exact scope and price are confirmed before payment.
+## Project feedback
 
-## Separate $35 Upwork sales-data service
-
-AI-assisted Excel sales-data cleanup: up to two fixed-format CSV/XLSX files (one table each), 100 CNY sales rows total, monthly and channel summaries, an exception and duplicate log, one editable chart, update notes, and one in-scope correction round. Up to two hours of agreed work; five-day delivery. [View on Upwork](https://www.upwork.com/services/product/admin-customer-support-clean-sales-spreadsheets-with-an-excel-monthly-and-channel-summary-2102256043653784384) and message Wen there with 10–20 anonymized sample rows before ordering. Keep this service's inquiries and ordering on Upwork, not in the ClearSheet public form.
-
-## Privacy boundary
-
-Do not upload or post real documents, customer names, addresses, payment or identity data, shipment-party data, credentials, or proprietary business values. The compatibility check runs in the browser and stores or sends nothing. The public inquiry form accepts document structure only.
-
-All examples are labeled **DEMO / SYNTHETIC** and are not customer results or accuracy claims.
+Report reproducible issues with the public demos only; never attach real documents or include credentials, customer information, addresses, payments, identities, or proprietary data.
